@@ -492,7 +492,7 @@ async function load() {
     shown = text;
     arrange(data, built.box);
     $("load").remove();
-    setMode("overview");
+    setMode("walk");
     if (built.failed) hint(`${built.failed} objects did not load.`, 8);
     view.ready = true;
 }
